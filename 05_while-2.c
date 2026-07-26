@@ -11,7 +11,7 @@ int main()
             printf("정수를 입력하세요");
             scanf("%d", &num);
         }
-        else if(num % 2 != 0) {
+        else if(num % 2 != 0) { ///NOT을 쓸때는 !가 앞에
             printf("정수를 입력하세요");
             scanf("%d", &num);
         }    
