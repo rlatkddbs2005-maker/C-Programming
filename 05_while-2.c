@@ -4,7 +4,7 @@ int main()
     int num, evensum = 0;
     printf("정수를 입력하세요\n 0을 입력하면 멈춥니다");
     scanf("%d", &num);
-    while(num > 0)
+    while(num != 0)
     {
         if(num % 2 == 0) {
             evensum = evensum + num;
