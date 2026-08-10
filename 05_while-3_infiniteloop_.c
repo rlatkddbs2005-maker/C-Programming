@@ -14,12 +14,11 @@ int main()
                 break;
             case 3:
                 printf("프로그램을 종료합니다.\n");
-                break;
+                return 0;
             default:
             printf("잘못된 입력합니다.\n");
         }
-        if(number == 3)
-            break;
+
     }
     return 0;
 }
