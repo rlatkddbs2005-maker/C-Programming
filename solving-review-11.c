@@ -14,7 +14,7 @@ int count_wildcard_match(char str[], char str_search[]) {
     int str_len_search1 = star_index;                          
     int str_len_search2 = str_len_search - star_index - 1;     
 
-    for (int i = 0; i <= str_len - str_len_search1; i++) {
+    for (int i = 0; i <= str_len - str_len_search1 - str_len_search2; i++) {
         int j = 0;
         for (j = 0; j < str_len_search1; j++) {
             if (str[i + j] != str_search[j])
@@ -30,7 +30,7 @@ int count_wildcard_match(char str[], char str_search[]) {
                             break;
                         }                       
                     }
-                    if(m == str_len_search2) {
+                    if(m == str_len_search2) {  
                         count++;
                         i = k + m -1;
                         break;

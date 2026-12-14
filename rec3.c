@@ -29,10 +29,10 @@ int main() {
 void wrt_backward(void) {
     int c;
     c = getchar();
-    if(c != '\n' && c != EOF) {
+    if(c != '\n')
         wrt_backward();
-        putchar(c);
-    } 
+    putchar(c);
+    
 }
 
 int main(void) {
